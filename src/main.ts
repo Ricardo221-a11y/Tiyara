@@ -66,8 +66,8 @@ function ask() {
 function yes() {
   const msg = encodeURIComponent("I saw it. Let's start afresh ❤️");
   show(
-    `<h1>Ndatenda, my love</h1>
-     <p>Thank you for giving us another chance. I won't take it lightly.</p>
+    `<h1>Thank you, my love</h1>
+     <p>Thank you for giving us another chance to be happy again. I won't take it lightly.</p>
      <p>Ndinokuda.<br>${myName}</p>
      <figure><img src="/media/trees.jpg" alt="us together"></figure>
      ${whatsapp ? `<a class="main" href="https://wa.me/${whatsapp}?text=${msg}">Tell me on WhatsApp</a>` : ""}`,
