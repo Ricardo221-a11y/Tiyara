@@ -1,7 +1,7 @@
 // CHANGE YOUR WORDS HERE
-export const herName = "mudiwa";        // her name or nickname
+export const herName = "Tiyara";        // her name or nickname
 export const myName = "your man";       // your name
-export const whatsapp = "";             // your number e.g. "263771234567" (no + sign)
+export const whatsapp = "263773875594"; // your number e.g. "263771234567" (no + sign)
 
 type Photo = { file: string; note: string };
 export type Page = { title: string; text: string[]; photos?: Photo[]; video?: boolean; button: string };
