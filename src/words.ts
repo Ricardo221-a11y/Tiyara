@@ -10,11 +10,11 @@ export const pages: Page[] = [
   {
     title: `Hi ${herName}`,
     text: ["I made you something small.", "Please go through it to the end, handiti?"],
-    photos: [{ file: "smile.jpg", note: "this smile, maze" }],
+    photos: [{ file: "smile.jpg", note: "this smile, my weakness" }],
     button: "Open it",
   },
   {
-    title: "Ndine urombo",
+    title: "Im sorry",
     text: [
       "I know things haven't been okay between us these past few days.",
       "We've been misunderstanding each other and I know I've hurt you. I'm sorry for my part, truly.",
