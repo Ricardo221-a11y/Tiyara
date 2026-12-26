@@ -36,7 +36,7 @@ function page(i: number) {
 }
 
 function ask() {
-  const pleas = ["Not yet", "Are you sure?", "Ndapota", "Think about it small", ""];
+  const pleas = ["Not yet", "Are you sure?", "Please", "Think about it small", ""];
   let taps = 0;
   show(
     `<h1>Can we start afresh, ${herName}?</h1>
